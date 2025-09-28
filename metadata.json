@@ -1,0 +1,5 @@
+{
+  "name": "React Story Viewer",
+  "description": "A simplified version of the Instagram Stories feature. Users can view a series of image-based stories with automatic progression, manual navigation, and pause/resume functionality.",
+  "requestFramePermissions": []
+}
